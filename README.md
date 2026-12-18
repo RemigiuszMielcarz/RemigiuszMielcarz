@@ -15,36 +15,38 @@
 
 ## ⚡ What I do
 
-I build the systems that sell. Co-Founder and CTO at **[Koda Plus](https://github.com/Koda-Plus)**, a software agency from Wrocław: e-commerce platforms, B2B wholesale portals and web apps, built on Astro and Medusa.
+I build the systems that sell. Co-Founder and CTO at **[Koda Plus](https://github.com/Koda-Plus)**, a software house from Wrocław: e-commerce stores, B2B wholesale platforms, websites, mobile apps and web apps, with the store, warehouse, accounting, marketplaces and shipping connected into one system.
 
-- 🏭 **Wholesale B2B is my home turf.** Customer-group pricing, VAT-ID registration, MOQ, quick-order from an SKU list, credit limits, ERP sync. The unglamorous logic that decides whether a wholesaler actually buys online.
-- 🤖 **I orchestrate agents, not just code.** A fleet of AI agents works in parallel on top of our own knowledge base of standards and tested modules, while I own the architecture and the quality gate.
-- 🎯 **Proof over pitch.** We build a working demo of the client's store before the first call. Then we talk.
+- 🏭 **Wholesale B2B is my home turf.** Customer-group pricing, company sign-up with approval, negotiations, trade credit, quick ordering by product code, ERP sync with Subiekt nexo and Comarch Optima. The unglamorous logic that decides whether a wholesaler actually buys online.
+- 📦 **Medusa.js integrations for the Polish market.** I lead our open-source set of nineteen Medusa v2 integrations, ten of them featured in the official Medusa directory.
+- 🤖 **AI gives the pace, I give the judgement.** We use AI agents where they genuinely speed up the work, on top of our own knowledge base of standards and tested modules. Architecture, decisions and everything that reaches the client stay with us.
+- 🎯 **Proof over pitch.** Our offers come with an interactive first version of the solution, so the client judges real software, not slides.
 
 ## 🏗️ What I am building now
 
 | Project | What it is | Live |
 |---|---|---|
-| **KODA SUPPLY** | B2B wholesale demo store. The engine running in the open: group pricing, quick-order, checkout. | [demo.koda.plus](https://demo.koda.plus) |
-| **koda.plus** | Agency site. Astro 6 on Cloudflare Workers, bilingual, animation-heavy. | [koda.plus](https://www.koda.plus) |
-| **[serum](https://github.com/Koda-Plus/serum)** | Streetwear, music and street-art gallery storefront. Next.js 16 + Tailwind 4. | [demo](https://serum-koda-demo.vercel.app) |
-| **[schmidt-revolution-demo](https://github.com/Koda-Plus/schmidt-revolution-demo)** | Hyper-personalised e-commerce concept for a German wheel brand. Astro 6 + React + MapLibre. | [demo](https://demo-five-dun-69.vercel.app) |
+| **[medusa-integrations](https://github.com/Koda-Plus/medusa-integrations)** | Nineteen Medusa v2 integrations on npm under `@koda-plus`: Allegro, Base, OLX, InPost, DPD, Subiekt nexo, Fakturownia + KSeF, Stripe, Kit and B2B modules. Ten featured by Medusa. | [npm](https://www.npmjs.com/search?q=%40koda-plus%2Fmedusa-plugin) |
+| **KODA SUPPLY** | Our B2B wholesale demo store. The engine running in the open: group pricing, quick ordering, checkout. | [demo.koda.plus](https://demo.koda.plus) |
+| **koda.plus** | Agency site. Astro 6 and GSAP on Cloudflare, Polish and English, with KODA Vault, our public knowledge base. | [koda.plus](https://www.koda.plus) |
+| **Client launches** | Coming soon: B2B platforms for a fuel systems supplier and a dental wholesaler, a herbal blend store and a biology exam course platform, all on Medusa. | [portfolio](https://www.koda.plus/en/portfolio) |
 
-Command Center (our own CRM, lead-gen and agent orchestrator) and most client work live in private repos.
+Command Center (our own CRM, lead generation and agent orchestration) and client work live in private repositories.
 
 ## ⚙️ Stack
 
-| **Languages** | **Frontend** | **Backend & Commerce** | **Infra, AI & Tools** |
+| **Languages** | **Frontend & mobile** | **Backend & commerce** | **Infra, AI & tools** |
 |---|---|---|---|
 | ![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) | ![Astro](https://img.shields.io/badge/-Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) | ![Medusa](https://img.shields.io/badge/-Medusa.js-000000?style=flat-square&logo=medusa&logoColor=white) | ![Cloudflare](https://img.shields.io/badge/-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
-| ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) | ![Node.js](https://img.shields.io/badge/-Node.js-8CC84B?style=flat-square&logo=node.js&logoColor=white) | ![Railway](https://img.shields.io/badge/-Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white) |
-| ![SQL](https://img.shields.io/badge/-SQL-336791?style=flat-square&logo=postgresql&logoColor=white) | ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) | ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
-| ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![Tailwind CSS](https://img.shields.io/badge/-Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) | ![Stripe](https://img.shields.io/badge/-Stripe-008CDD?style=flat-square&logo=stripe&logoColor=white) | ![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) |
-| ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) | ![Motion](https://img.shields.io/badge/-Motion-FFEE00?style=flat-square&logo=framer&logoColor=black) | ![Shopify](https://img.shields.io/badge/-Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white) | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-| ![Liquid](https://img.shields.io/badge/-Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white) | ![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=three.js&logoColor=white) | ![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white) | ![Blender](https://img.shields.io/badge/-Blender-E87D0D?style=flat-square&logo=blender&logoColor=white) |
-| ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white) | ![Webflow](https://img.shields.io/badge/-Webflow-146EF5?style=flat-square&logo=webflow&logoColor=white) | ![Resend](https://img.shields.io/badge/-Resend-000000?style=flat-square&logo=resend&logoColor=white) | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
+| ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white) | ![Payload](https://img.shields.io/badge/-Payload%20CMS-000000?style=flat-square&logo=payloadcms&logoColor=white) | ![Railway](https://img.shields.io/badge/-Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white) |
+| ![SQL](https://img.shields.io/badge/-SQL-336791?style=flat-square&logo=postgresql&logoColor=white) | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) | ![Node.js](https://img.shields.io/badge/-Node.js-8CC84B?style=flat-square&logo=node.js&logoColor=white) | ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
+| ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![Expo](https://img.shields.io/badge/-React%20Native%20%2B%20Expo-000020?style=flat-square&logo=expo&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) | ![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) |
+| ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) | ![Tailwind CSS](https://img.shields.io/badge/-Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) | ![Stripe](https://img.shields.io/badge/-Stripe-008CDD?style=flat-square&logo=stripe&logoColor=white) | ![MCP](https://img.shields.io/badge/-MCP-000000?style=flat-square&logo=anthropic&logoColor=white) |
+| ![Liquid](https://img.shields.io/badge/-Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white) | ![GSAP](https://img.shields.io/badge/-GSAP-0AE448?style=flat-square&logo=greensock&logoColor=black) | ![Shopify](https://img.shields.io/badge/-Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white) | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white) | ![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=three.js&logoColor=white) | ![Resend](https://img.shields.io/badge/-Resend-000000?style=flat-square&logo=resend&logoColor=white) | ![Blender](https://img.shields.io/badge/-Blender-E87D0D?style=flat-square&logo=blender&logoColor=white) |
+| | ![Webflow](https://img.shields.io/badge/-Webflow-146EF5?style=flat-square&logo=webflow&logoColor=white) | ![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white) | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
 
-Polish e-commerce plumbing: InPost and DHL shipping, Subiekt GT and other ERP sync, VIES VAT-ID validation, Fakturownia invoicing.
+Polish e-commerce plumbing: InPost and DPD shipping, Allegro, OLX and Base, Subiekt nexo and Comarch Optima, Fakturownia with KSeF, VIES and the VAT whitelist.
 
 ## 🎓 Background
 
@@ -77,7 +79,7 @@ Software Engineer, Frontend Developer (React), REST API (Intermediate), JavaScri
 <div align="center">
 
 **Selling something online and the system is fighting you?**<br>
-Tell me what you sell and to whom. You get a working demo, not a slide deck.
+Tell me what you sell and to whom. You get a working first version, not a slide deck.
 
 [![Book a call](https://img.shields.io/badge/Book%20a%20call-26D07C?style=for-the-badge&logoColor=white)](https://www.koda.plus/kontakt)
 [![Email](https://img.shields.io/badge/remik@koda.plus-212721?style=for-the-badge&logo=gmail&logoColor=white)](mailto:remik@koda.plus)
