@@ -53,19 +53,13 @@ Polish e-commerce plumbing: InPost and DPD shipping, Allegro, OLX and Base, Subi
 **Experience**
 
 - **Co-Founder / CTO** at **Koda Plus** (2026 &rarr; now)
-- **Co-Founder / CTO** at **Flipico Agency** (2022 &rarr; now)
+- **Co-Founder / CTO** at **Flipico Agency** (2022 &rarr; 2026)
 - **Full-stack Web Developer** at **BOWWE** (2022)
 
 **Education**, Wrocław University of Technology
 
 - **MSc**, Electronic Systems in Mechatronics
 - **BSc**, Automatics and Robotics
-
-## 🧰 Earlier work
-
-Low-code and Webflow era, still live and still earning:
-
-**[Deckline](https://deckline.pl)** (TypeScript, Stripe, Node, Express, Baselinker, 3D bin packing, InPost and DHL API), **[Eu4ya by Tiguar](https://www.euforya.pl)** (Bookero, Make, Hotjar), **[vSprint](https://konferencja.vsprint.pl)** (Stripe, Node, QR scanner, Airtable, invoicing API), **[Gordon Trade](https://www.gordontrade.pl)** (Google Translate API, Webflow Localization), **[Moto M5](https://oponykola.pl)** (Shopify CLI, Liquid, GraphQL, Wheel Size API)
 
 ## 🏅 Certifications
 
